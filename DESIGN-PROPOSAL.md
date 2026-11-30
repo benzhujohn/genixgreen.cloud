@@ -24,7 +24,7 @@
 | 项目 | 值 |
 |---|---|
 | Android APK 直链 | `https://www.genixgreen.cloud/download/android/genixgreen.apk`　（27 MB，最近更新 2026-04-22） |
-| iOS App Store | `https://apps.apple.com/cn/app/genixgreen/id6479182549` |
+| iOS App Store | `https://apps.apple.com/us/app/genixgreen/id6479182549` |
 | SaaS 网页端 | `https://mana.genixgreen.cloud/` |
 | Logo（矢量） | `https://www.genixgreen.cloud/img/logo.svg`（已下载到项目里） |
 | 应用截图 | `https://www.genixgreen.cloud/img/mobile.png`（单张 iPhone X mockup） |

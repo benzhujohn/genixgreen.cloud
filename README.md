@@ -5,4 +5,4 @@ GENIXGREEN「Household Smart APP (LV)」官方下载站。纯静态站点：原�
 - **线上地址**：https://www.genixgreen.cloud/
 - **官网**：https://genixgreen.com/
 - **Android APK**：https://www.genixgreen.cloud/download/android/genixgreen.apk
-- **App Store**：https://apps.apple.com/tw/app/genixgreen/id6479182549
+- **App Store**：https://apps.apple.com/us/app/genixgreen/id6479182549

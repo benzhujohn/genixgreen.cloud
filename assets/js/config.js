@@ -13,7 +13,7 @@ window.GG_CONFIG = {
     // Android：APK 直链（仓库内已预留 download/android/ 目录，可直接替换文件）
     androidApk: 'https://www.genixgreen.cloud/download/android/genixgreen.apk',
     // iOS：App Store
-    iosStore: 'https://apps.apple.com/tw/app/genixgreen/id6479182549',
+    iosStore: 'https://apps.apple.com/us/app/genixgreen/id6479182549',
     // 可选：Google Play（留空则对应按钮自动隐藏）
     googlePlay: '',
     // 公司官网（页脚「官网」入口）

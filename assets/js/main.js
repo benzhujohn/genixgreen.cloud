@@ -230,6 +230,17 @@
     var wx = $('#wxHint');
     if (wx && /MicroMessenger/i.test(navigator.userAgent)) {
       setTimeout(function () { wx.classList.add('is-on'); }, 900);
+      // 微信里点下载按钮时：先放行跳转，避免被提示遮罩吞掉点击
+      $$('[data-gg-href]').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          var url = get(links, el.getAttribute('data-gg-href'));
+          if (url && !isPlaceholder(url)) {
+            e.stopPropagation();
+            wx.classList.remove('is-on');
+            window.location.href = url;
+          }
+        }, true);
+      });
     }
     var wxClose = $('#wxClose');
     if (wxClose) wxClose.addEventListener('click', function () { wx.classList.remove('is-on'); });
